@@ -1,0 +1,136 @@
+/* ── Layout ─────────────────────────────────────────────────── */
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* ── Header ─────────────────────────────────────────────────── */
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  height: 60px;
+  background: #1a2a4a;
+  color: #fff;
+  flex-shrink: 0;
+  gap: 16px;
+}
+.header-left { display: flex; align-items: center; gap: 12px; }
+.header-logo { font-size: 22px; opacity: 0.85; }
+.app-header h1 { font-size: 16px; font-weight: 700; letter-spacing: 0.3px; }
+.header-sub { font-size: 11px; opacity: 0.6; display: block; margin-top: 1px; }
+.header-right { display: flex; align-items: center; gap: 12px; }
+
+.btn-add {
+  background: #e8931a;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 7px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background 0.15s;
+}
+.btn-add:hover { background: #d07e10; }
+
+.btn-sync-all {
+  background: #1e40af;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 7px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.btn-sync-all:hover:not(:disabled) { background: #1e3a8a; }
+.btn-sync-all:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.user-chip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 20px;
+  padding: 5px 12px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.user-chip:hover { background: rgba(255,255,255,0.18); }
+
+/* ── Site tabs ──────────────────────────────────────────────── */
+.site-tabs {
+  display: flex;
+  gap: 2px;
+  padding: 0 24px;
+  background: #1a2a4a;
+  border-bottom: 1px solid #e2e8f0;
+  flex-shrink: 0;
+}
+.tab {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 18px;
+  background: transparent;
+  border: none;
+  border-bottom: 3px solid transparent;
+  color: rgba(255,255,255,0.5);
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.15s;
+  cursor: pointer;
+}
+.tab:hover { color: #fff; background: rgba(255,255,255,0.06); }
+.tab.active { color: #fff; border-bottom-color: #e8931a; }
+.tab-count {
+  background: rgba(255,255,255,0.15);
+  border-radius: 10px;
+  padding: 1px 7px;
+  font-size: 11px;
+}
+.tab.active .tab-count { background: #e8931a; }
+
+/* ── Main area ──────────────────────────────────────────────── */
+.app-main {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+.table-area {
+  flex: 1;
+  overflow: hidden;
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+.app-layout.with-chat .table-area { flex: 1; min-width: 0; }
+
+/* ── States ─────────────────────────────────────────────────── */
+.loading, .empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+  color: #94a3b8;
+  gap: 16px;
+  font-size: 14px;
+}
+.empty p { font-size: 15px; }
+
+/* ── Site dot colors ────────────────────────────────────────── */
+.site-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+.site-dot.site-soucy   { background: #3b82f6; }
+.site-dot.site-laxou   { background: #8b5cf6; }
+.site-dot.site-morocco { background: #10b981; }
